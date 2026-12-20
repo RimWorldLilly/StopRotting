@@ -1,3 +1,6 @@
+v1.0.8
+- [문서] 사용자용 About 설명에서 개발 메모를 제거하고 CompRottable TickInterval 차단, RotProgress 초기화, 컴포넌트 비활성화 및 호환성 주의를 한국어/영어로 재작성
+
 v1.0.7
 - [문서] About.xml의 modVersion을 누적 커밋 수 규칙에 맞춰 1.0.7로 갱신
 

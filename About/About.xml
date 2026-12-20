@@ -3,58 +3,33 @@
   <name>Stop Rotting</name>
   <packageId>Lilly.StopRotting</packageId>
   <author>Lilly</author>
-  <supportedVersions>
-    <li>1.7</li>
-  </supportedVersions>
+  <url>https://github.com/RimWorldLilly/StopRotting</url>
+  <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
-    <li>
-      <packageId>brrainz.harmony</packageId>
-      <displayName>Harmony</displayName>
-      <steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl>
-    </li>
+    <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
   </modDependencies>
-  <loadAfter>
-    <li>brrainz.harmony</li>
-  </loadAfter>
-  <description>
-AI한테 맡겨봤으나 결국엔 내가 마무리한 모드
-아래 설명도 살짝 개판임.
-실제 작동 방식은 부패comp를 아예 비활성 하는 방식.
-그래서 설명란에 부패 설명 자체가 사라지는걸 볼수 있음.
-comp 자체가 꺼지기 때문에 복구가 안되니 주의.
-부패 관련 모드가 있으면 영향 받음.
-  
-# Stop Rotting
+  <loadAfter><li>brrainz.harmony</li></loadAfter>
+  <description>RimWorld 1.7에서 CompRottable이 처리하는 물체의 부패를 중지하는 Harmony 모드입니다. 부패 진행을 멈추는 것뿐 아니라 기존 부패 진행도도 0으로 초기화한 뒤 부패 컴포넌트를 비활성화합니다.
 
-Prevents rottable things from rotting by disabling their rot ticks.
+[작동 방식]
+• CompRottable.TickInterval에 Harmony Prefix를 적용해 원본 틱 처리를 실행하지 않습니다.
+• 적용 시 RotProgress가 0이 아니면 0으로 되돌립니다. 이미 부패가 진행 중인 대상도 해당 컴포넌트 기준으로 신선한 단계로 복구됩니다.
+• CompRottable.disabled를 true로 설정해 해당 부패 컴포넌트를 비활성화합니다.
+• 별도 설정 없이 CompRottable이 적용된 대상에 자동으로 적용됩니다.
 
-**Features**
-- Completely stops rot progression.
-- Resets existing rot progress to zero, restoring items to the Fresh stage when applicable.
-- Prevents rot-related damage and destruction caused by the normal rot ticking process.
-- Automatically applies to rottable things handled by `CompRottable`.
+[주의 및 호환성]
+• 이 모드는 CompRottable 컴포넌트를 비활성화합니다. 따라서 일부 정보창이나 설명에서 부패 관련 표시가 나타나지 않을 수 있습니다.
+• 컴포넌트 자체가 비활성화되므로 이 모드가 적용된 동안에는 부패가 다시 진행되지 않습니다. 다른 모드가 CompRottable의 상태나 기능을 별도로 제어한다면 동작이 충돌하거나 영향을 받을 수 있습니다.
+• CompRottable과 별개로 독자적인 부패 시스템을 구현한 모드는 이 패치의 영향을 받지 않을 수 있습니다.
+• Harmony가 필요합니다.
 
-**Compatibility**
-- RimWorld 1.7
-- Requires Harmony
+English
+Stops rotting for Things handled by RimWorld's CompRottable component.
 
-**Note:** This mod targets the vanilla `CompRottable` ticking process. Other mods that modify rot behavior independently may not be affected.
+A Harmony Prefix intercepts CompRottable.TickInterval and skips the original tick. It resets any non-zero RotProgress to zero, then sets the component's disabled flag to true. This restores already-rotting targets to the fresh stage as represented by CompRottable and prevents further rot ticks.
 
-# 부패 방지 (Stop Rotting)
+The component is disabled rather than merely slowed. As a result, rot-related information may no longer appear in some inspect descriptions. Other mods that alter CompRottable behavior may be affected, while mods using a separate custom rot system may not be covered. Harmony is required.
 
-부패 가능한 물건의 부패 처리를 비활성화하여 부패를 완전히 방지합니다.
-
-**주요 기능**
-- 부패 진행을 완전히 정지합니다.
-- 이미 부패가 진행된 대상의 부패 진행도를 0으로 초기화하여, 해당하는 경우 신선한 상태로 복구합니다.
-- 일반적인 부패 처리 과정에서 발생하는 부패 피해와 부패로 인한 파괴를 방지합니다.
-- `CompRottable`이 적용된 부패 가능 대상에 자동으로 적용됩니다.
-
-**호환성**
-- 림월드 1.7
-- Harmony 필요
-
-**참고:** 이 모드는 바닐라 `CompRottable`의 부패 처리에 적용됩니다. 다른 모드가 별도의 방식으로 부패를 처리하는 경우에는 영향을 주지 않을 수 있습니다.
-
-</description>
-<modVersion>1.0.7</modVersion></ModMetaData>
+More details &amp; source code: https://github.com/RimWorldLilly/StopRotting#readme</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.8</modVersion>
+</ModMetaData>
