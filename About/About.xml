@@ -1,9 +1,10 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Stop Rotting</name>
   <packageId>Lilly.StopRotting</packageId>
   <author>Lilly</author>
   <url>https://github.com/RimWorldLilly/StopRotting</url>
+  <modIconPath>Lilly_64</modIconPath>
   <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
@@ -31,5 +32,5 @@ A Harmony Prefix intercepts CompRottable.TickInterval and skips the original tic
 The component is disabled rather than merely slowed. As a result, rot-related information may no longer appear in some inspect descriptions. Other mods that alter CompRottable behavior may be affected, while mods using a separate custom rot system may not be covered. Harmony is required.
 
 More details &amp; source code: https://github.com/RimWorldLilly/StopRotting#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.8</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.0.9</modVersion>
 </ModMetaData>
