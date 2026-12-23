@@ -1,36 +1,23 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
   <name>Stop Rotting</name>
-  <packageId>Lilly.StopRotting</packageId>
   <author>Lilly</author>
+  <packageId>Lilly.StopRotting</packageId>
   <url>https://github.com/RimWorldLilly/StopRotting</url>
-  <modIconPath>Lilly_64</modIconPath>
+  <modIconPath>Textures/Lilly_64.png</modIconPath>
   <supportedVersions><li>1.7</li></supportedVersions>
   <modDependencies>
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
   </modDependencies>
   <loadAfter><li>brrainz.harmony</li></loadAfter>
-  <description>RimWorld 1.7에서 CompRottable이 처리하는 물체의 부패를 중지하는 Harmony 모드입니다. 부패 진행을 멈추는 것뿐 아니라 기존 부패 진행도도 0으로 초기화한 뒤 부패 컴포넌트를 비활성화합니다.
+  <description>Prevents rotting for things that use RimWorld's vanilla CompRottable component. Choose whether to remove the component or keep it and block its rot ticks.
 
-[작동 방식]
-• CompRottable.TickInterval에 Harmony Prefix를 적용해 원본 틱 처리를 실행하지 않습니다.
-• 적용 시 RotProgress가 0이 아니면 0으로 되돌립니다. 이미 부패가 진행 중인 대상도 해당 컴포넌트 기준으로 신선한 단계로 복구됩니다.
-• CompRottable.disabled를 true로 설정해 해당 부패 컴포넌트를 비활성화합니다.
-• 별도 설정 없이 CompRottable이 적용된 대상에 자동으로 적용됩니다.
+RimWorld의 바닐라 CompRottable 컴포넌트를 사용하는 물체의 부패를 방지합니다. 컴포넌트를 제거하거나 유지한 채 부패 틱을 차단하는 방식을 선택할 수 있습니다.
 
-[주의 및 호환성]
-• 이 모드는 CompRottable 컴포넌트를 비활성화합니다. 따라서 일부 정보창이나 설명에서 부패 관련 표시가 나타나지 않을 수 있습니다.
-• 컴포넌트 자체가 비활성화되므로 이 모드가 적용된 동안에는 부패가 다시 진행되지 않습니다. 다른 모드가 CompRottable의 상태나 기능을 별도로 제어한다면 동작이 충돌하거나 영향을 받을 수 있습니다.
-• CompRottable과 별개로 독자적인 부패 시스템을 구현한 모드는 이 패치의 영향을 받지 않을 수 있습니다.
-• Harmony가 필요합니다.
+More details:
+https://github.com/RimWorldLilly/StopRotting#readme
 
-English
-Stops rotting for Things handled by RimWorld's CompRottable component.
-
-A Harmony Prefix intercepts CompRottable.TickInterval and skips the original tick. It resets any non-zero RotProgress to zero, then sets the component's disabled flag to true. This restores already-rotting targets to the fresh stage as represented by CompRottable and prevents further rot ticks.
-
-The component is disabled rather than merely slowed. As a result, rot-related information may no longer appear in some inspect descriptions. Other mods that alter CompRottable behavior may be affected, while mods using a separate custom rot system may not be covered. Harmony is required.
-
-More details &amp; source code: https://github.com/RimWorldLilly/StopRotting#readme</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.0.9</modVersion>
+Source code:
+https://github.com/RimWorldLilly/StopRotting</description>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.10</modVersion>
 </ModMetaData>
