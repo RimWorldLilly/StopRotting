@@ -33,3 +33,7 @@ The default mode is **Remove CompRottable component**. The selected mode is stor
 ## Build
 
 Run `Build.bat` from the mod root. The project targets .NET 10 and references the RimWorld 1.7 game-root `Assembly-CSharp.dll` and `UnityStubs.dll`, plus Harmony 3.0. The build output is `Assemblies/StopRotting.dll`.
+
+## GitHub Actions build
+
+Every branch push and manual workflow run builds the Release DLL on `windows-latest` with .NET SDK 10. CI uses the three reference assemblies from `RimWorldModBase/dll`. When the generated DLL differs, only `Assemblies/StopRotting.dll` is committed back to the same branch; About version and CHANGELOG are updated in that build commit.
