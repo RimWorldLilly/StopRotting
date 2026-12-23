@@ -1,5 +1,6 @@
-v1.1.11
+v1.1.12
 - [빌드] GitHub Actions Windows/.NET 10 Release 빌드 및 Assemblies DLL 자동 반영 워크플로 추가
+- [수정] RimWorld 1.7 Listing_Standard.RadioButton API 사용
 
 v1.1.10
 - [추가] 부패 컴포넌트 제거와 부패 틱 차단 중 방식을 선택하는 설정 추가

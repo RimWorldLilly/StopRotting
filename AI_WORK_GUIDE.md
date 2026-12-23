@@ -13,7 +13,7 @@
 - `About/About.xml`: mod metadata, icon, dependency and version.
 - `Source/StopRotting.csproj`: .NET 10 project.
 - `Source/StopRotting.cs`: Harmony bootstrap, removal helper and patches.
-- `Source/StopRottingMod.cs`: persistent mode setting and Mod Settings UI.
+- `Source/StopRottingMod.cs`: persistent mode setting and Mod Settings UI using Listing_Standard.RadioButton.
 - `Build.bat`: root Release build script.
 - `Assemblies/StopRotting.dll`: game build output.
 - `Textures/Lilly_64.png`: Mod Settings icon.

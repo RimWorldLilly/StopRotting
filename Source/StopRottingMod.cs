@@ -55,7 +55,7 @@ namespace Lilly.StopRotting
             listing.Label("부패 방지 방식 / Rot prevention method");
             listing.Gap(6f);
 
-            if (listing.RadioButtonLabeled(
+            if (listing.RadioButton(
                 "부패 컴포넌트 제거 / Remove CompRottable component",
                 CurrentMode == StopRottingMode.RemoveComponent))
                 CurrentSettings.mode = StopRottingMode.RemoveComponent;
@@ -66,7 +66,7 @@ namespace Lilly.StopRotting
 
             listing.GapLine();
 
-            if (listing.RadioButtonLabeled(
+            if (listing.RadioButton(
                 "부패 틱 차단 / Block rot ticks",
                 CurrentMode == StopRottingMode.BlockTick))
                 CurrentSettings.mode = StopRottingMode.BlockTick;
