@@ -14,10 +14,20 @@
 
 RimWorld의 바닐라 CompRottable 컴포넌트를 사용하는 물체의 부패를 방지합니다. 컴포넌트를 제거하거나 유지한 채 부패 틱을 차단하는 방식을 선택할 수 있습니다.
 
+[저작권 및 라이선스]
+저작권자: Copyright (C) 2026 Lilly
+라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
+라이선스 전문: https://github.com/RimWorldLilly/StopRotting/blob/main/LICENSE
+
+[Copyright &amp; License]
+Copyright holder: Copyright (C) 2026 Lilly
+License: GNU General Public License v3.0 only (GPL-3.0-only)
+Full license text: https://github.com/RimWorldLilly/StopRotting/blob/main/LICENSE
+
 More details:
 https://github.com/RimWorldLilly/StopRotting#readme
 
 Source code:
 https://github.com/RimWorldLilly/StopRotting</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.16</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.17</modVersion>
 </ModMetaData>
