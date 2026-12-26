@@ -1,4 +1,5 @@
-v1.1.19
+v1.1.21
+- [빌드] GitHub Actions에서 .NET 10 Release DLL 빌드 및 Assemblies 자동 반영
 - [문서/About] CompRottable 제거 방식과 틱 차단 방식의 차이, 기본 설정, 타 모드 호환성 주의사항을 한·영으로 상세화.
 
 v1.1.18
@@ -34,6 +35,7 @@ v1.0.7
 
 v1.0
 버전 입력
+
 
 
 
