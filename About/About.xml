@@ -10,24 +10,23 @@
     <li><packageId>brrainz.harmony</packageId><displayName>Harmony</displayName><steamWorkshopUrl>steam://url/CommunityFilePage/2009463077</steamWorkshopUrl></li>
   </modDependencies>
   <loadAfter><li>brrainz.harmony</li></loadAfter>
-  <description>Prevents rotting for things that use RimWorld's vanilla CompRottable component. Choose whether to remove the component or keep it and block its rot ticks.
+  <description>[한국어]
+RimWorld 바닐라 CompRottable 컴포넌트를 사용하는 물체의 부패를 방지합니다. 옵션 > 모드 설정 > Stop Rotting에서 두 가지 처리 방식을 선택할 수 있습니다.
 
-RimWorld의 바닐라 CompRottable 컴포넌트를 사용하는 물체의 부패를 방지합니다. 컴포넌트를 제거하거나 유지한 채 부패 틱을 차단하는 방식을 선택할 수 있습니다.
+[부패 방지 방식]
+• CompRottable 컴포넌트 제거(기본값): 물체의 실제 컴포넌트 목록에서 CompRottable을 제거합니다. 새로 생성되는 물체와 세이브 로드 중 컴포넌트가 재구성되는 물체도 처리하며, 기존 물체는 바닐라 컴포넌트 틱 루프가 시작되기 전에 처리합니다. 제거 후 컴포넌트 유형 캐시도 다시 구성합니다.
+• 부패 틱 차단: CompRottable을 유지하면서 일반 틱과 희귀 틱에서 호출되는 TickInterval 처리를 차단하고 부패 진행도를 신선한 상태로 되돌립니다. 컴포넌트를 필요로 하는 다른 모드가 계속 찾을 수 있지만, 해당 시스템도 신선한 상태의 부패 진행도를 보게 됩니다.
 
-[저작권 및 라이선스]
-저작권자: Copyright (C) 2026 Lilly
-라이선스: GNU General Public License v3.0 only (GPL-3.0-only)
-라이선스 전문: https://github.com/RimWorldLilly/StopRotting/blob/main/LICENSE
+[호환성 및 주의사항]
+Harmony 3.0이 필요합니다. 대상은 바닐라 CompRottable이며, 별도의 자체 부패 시스템을 구현한 모드에는 자동 적용되지 않습니다. 컴포넌트 제거 방식을 선택하면 다른 모드가 해당 컴포넌트를 조회하지 못할 수 있으며, 이미 존재하는 물체에서 제거된 컴포넌트는 물체의 컴포넌트가 재구성될 때까지 다시 생성되지 않습니다.
 
-[Copyright &amp; License]
-Copyright holder: Copyright (C) 2026 Lilly
-License: GNU General Public License v3.0 only (GPL-3.0-only)
-Full license text: https://github.com/RimWorldLilly/StopRotting/blob/main/LICENSE
+[English]
+Prevents rot for things using vanilla CompRottable. Choose between removing the component (the default) or keeping it while blocking its rot ticks and resetting rot progress. Removing the component may affect other mods that query it; the tick-blocking mode keeps the component available but exposes fresh-stage rot progress. Requires Harmony 3.0. Mods with independent rot systems are not covered.
 
 More details:
 https://github.com/RimWorldLilly/StopRotting#readme
 
 Source code:
 https://github.com/RimWorldLilly/StopRotting</description>
-  <modVersion IgnoreIfNoMatchingField="True">1.1.18</modVersion>
+  <modVersion IgnoreIfNoMatchingField="True">1.1.19</modVersion>
 </ModMetaData>
